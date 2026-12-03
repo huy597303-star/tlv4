@@ -18,7 +18,7 @@ logging.basicConfig(
 )
 
 # ----------------- CẤU HÌNH HỆ THỐNG ----------------- #
-TOKEN = "9291585542:AAEVkHkBgZST1J0idaSXsZ_BRAxu7zrXkmg"
+TOKEN = "9251863262:AAHAZrXNxanHtTM1s0k4GWZfa7stZH93AQY"
 ADMIN_IDS = [8913526767]
 SEPAY_API_TOKEN = "9OAOWJ7EPNEIWSUMZ93V0OACREYI8U3JTFWS1LG7WVSK4DSCUCFZIX6XHFQNBE18"
 
@@ -144,12 +144,10 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         product_name = data.split("|")[1]
         
         prices = {
-            "facebook": 3500,
-            "tiktok": 2000,
-            "insstagram": 3000,
+            "VOUCHER 10 BUMX": 7000,
         }
         
-        price_per_item = 3000
+        price_per_item = 7000
         for key, val in prices.items():
             if key in product_name.lower():
                 price_per_item = val
