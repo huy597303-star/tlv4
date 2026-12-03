@@ -84,8 +84,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"💰 Số dư hiện tại: {balance:,} VNĐ\n"
         f"kính chào quý khách hàng tôi là bot bán hàng tự động phiên bản nâng cấp v4\n"
         f"quý khách có vấn đề gì thắc mắc liên hệ admin để được hướng dẫn ạ\n"
-        f"admin user:@fbnew2\n"
-        f"group: https://t.me/+xY9ecaYXAwwyOGV1\n"
+        f"admin user:@tqclone\n"
+        f"ZALO: 0376610252\n"
         f"Vui lòng chọn chức năng bên dưới:",
         reply_markup=reply_markup
     )
@@ -219,7 +219,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "Quý khách quét mã QR bên trên hoặc chuyển khoản theo thông tin:\n\n"
             "💚 **VPBANK:** `020420098386`\n"
             "👤 **Chủ TK:** PHAM VAN TUNG\n"
-            "📝 **Nội dung (Bắt buộc):** `" + str(user_id) + "`\n\n"
+            "📝 **Nội dung (Bắt buộc):** `" + str(NAP_MKH:07644) + "`\n\n"
             "⚡ _Tiền sẽ được cộng tự động sau vài giây!_"
         )
         keyboard = [[InlineKeyboardButton("🔙 Quay lại trang chủ", callback_data="home")]]
