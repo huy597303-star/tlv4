@@ -219,7 +219,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "Quý khách quét mã QR bên trên hoặc chuyển khoản theo thông tin:\n\n"
             "💚 **VPBANK:** `020420098386`\n"
             "👤 **Chủ TK:** PHAM VAN TUNG\n"
-            "📝 **Nội dung (Bắt buộc):** `" + str(NAP_MKH14596) + "`\n\n"
+            "📝 **Nội dung (Bắt buộc):** `" + str(NAP_userid) + "`\n\n"
             "⚡ _Tiền sẽ được cộng tự động sau vài giây!_"
         )
         keyboard = [[InlineKeyboardButton("🔙 Quay lại trang chủ", callback_data="home")]]
